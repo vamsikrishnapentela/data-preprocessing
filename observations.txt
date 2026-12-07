@@ -1,0 +1,8 @@
+Original records: 18
+Cleaned records: 15
+Records removed by duplicate/date/invalid-amount rules: 3
+Total expense after cleaning: Rs. 3986.00
+Categories found: Food, Bills, Transport, Entertainment, Uncategorized, Shopping
+Automated tests: PASSED
+
+Interpretation: category totals summarize the cleaned fictional records. Missing amounts were filled using the median of available non-negative amounts. Invalid dates and negative amounts were excluded.
